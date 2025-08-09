@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+transformers>=4.30
+torch                         # or torch-cpu if you don't have GPU
+pdfplumber
+python-docx
+pydantic
+regex
+sentence-transformers        # optional for RAG later
