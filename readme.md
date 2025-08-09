@@ -199,6 +199,5 @@ curl -X POST "http://127.0.0.1:8000/uploadfile/" \
 ## 👨‍💻 Author
 
 **Shashwat Kanungo**
-- 📧 Email: your.email@example.com
-- 🔗 GitHub: [@your-username](https://github.com/your-username)
-- 💼 LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
+- 📧 Email: shashwat.kanungo410@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/shashwatkanungo/
